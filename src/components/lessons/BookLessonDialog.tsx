@@ -36,10 +36,22 @@ type DialogProps = {
   options: BookingOptions;
   // Opened from a student's page: the student is already chosen and cannot be changed.
   studentId?: string;
+  // Opened from a teacher's page: the teacher is already chosen and cannot be changed.
+  teacherId?: string;
   variant?: ButtonVariant;
+  label?: string;
 };
 
-export function BookLessonDialog({ options, studentId, variant }: DialogProps) {
+export function BookLessonDialog({ options, studentId, teacherId, variant, label = "שיעור חדש" }: DialogProps) {
+  const fixedTeacher = options.teachers.find((t) => t.id === teacherId);
+  // From a teacher's page, only students enrolled in a subject the teacher teaches can be booked.
+  const formOptions = fixedTeacher
+    ? {
+        ...options,
+        students: options.students.filter((s) => s.subjects.some((x) => fixedTeacher.lessonTypeIds.includes(x.lessonTypeId))),
+      }
+    : options;
+  const noStudents = formOptions.students.length === 0;
   const [open, setOpen] = useState(false);
   const [formKey, setFormKey] = useState(0);
   return (
@@ -52,13 +64,23 @@ export function BookLessonDialog({ options, studentId, variant }: DialogProps) {
         }}
       >
         <Plus size={18} aria-hidden="true" />
-        שיעור חדש
+        {label}
       </Button>
       <Dialog open={open} onOpenChange={setOpen} title="שיעור חדש">
-        {options.students.length === 0 ? (
-          <Alert tone="warning">אין עדיין תלמידים פעילים הרשומים לתחום. הוסיפו תלמיד ותחום לימוד בדף התלמידים.</Alert>
+        {noStudents ? (
+          <Alert tone="warning">
+            {fixedTeacher
+              ? "אין עדיין תלמידים פעילים הרשומים לתחום שהמורה מלמד. הוסיפו תלמיד ותחום לימוד בדף התלמידים."
+              : "אין עדיין תלמידים פעילים הרשומים לתחום. הוסיפו תלמיד ותחום לימוד בדף התלמידים."}
+          </Alert>
         ) : (
-          <BookLessonForm key={formKey} options={options} fixedStudentId={studentId} onClose={() => setOpen(false)} />
+          <BookLessonForm
+            key={formKey}
+            options={formOptions}
+            fixedStudentId={studentId}
+            fixedTeacherId={teacherId}
+            onClose={() => setOpen(false)}
+          />
         )}
       </Dialog>
     </>
@@ -92,11 +114,13 @@ const dayOptions = WEEKDAY_LABELS.map((label, i) => ({ value: String(i), label }
 export function BookLessonForm({
   options,
   fixedStudentId,
+  fixedTeacherId,
   initial,
   onClose,
 }: {
   options: BookingOptions;
   fixedStudentId?: string;
+  fixedTeacherId?: string;
   initial?: BookingSlotChoice;
   onClose: () => void;
 }) {
@@ -106,8 +130,10 @@ export function BookLessonForm({
   const [mode, setMode] = useState<Mode>("single");
   const [studentId, setStudentId] = useState(fixedStudent?.id ?? "");
   const [lessonTypeId, setLessonTypeId] = useState(onlySubject?.lessonTypeId ?? "");
+  const fixedTeacher = options.teachers.find((t) => t.id === fixedTeacherId);
   const [teacherId, setTeacherId] = useState(
-    onlySubject && options.teachers.some((t) => t.id === onlySubject.regularTeacherId) ? onlySubject.regularTeacherId : "",
+    fixedTeacher?.id ??
+      (onlySubject && options.teachers.some((t) => t.id === onlySubject.regularTeacherId) ? onlySubject.regularTeacherId : ""),
   );
   const [date, setDate] = useState(initial?.date ?? "");
   const [start, setStart] = useState(initial?.start ?? "");
@@ -133,13 +159,19 @@ export function BookLessonForm({
   const teacher = options.teachers.find((t) => t.id === effectiveTeacherId);
   const isSelf = Boolean(effectiveTeacherId) && effectiveTeacherId === options.myTeacherId;
 
+  // With a fixed teacher, only the subjects that teacher teaches (and students enrolled in them) are offered.
+  const allowedTypes = fixedTeacher ? new Set(fixedTeacher.lessonTypeIds) : null;
   const subjectOptions = (student?.subjects ?? [])
+    .filter((s) => !allowedTypes || allowedTypes.has(s.lessonTypeId))
     .map((s) => options.lessonTypes.find((lt) => lt.id === s.lessonTypeId))
     .filter((lt) => lt !== undefined)
     .map((lt) => ({ value: lt.id, label: lt.name }));
   const teacherOptions = options.teachers
-    .filter((t) => t.lessonTypeIds.includes(lessonTypeId))
-    .map((t) => ({ value: t.id, label: t.id === regularTeacherId ? `${t.name} (מורה קבוע)` : `${t.name} (מחליף)` }));
+    .filter((t) => (fixedTeacher ? t.id === fixedTeacher.id : t.lessonTypeIds.includes(lessonTypeId)))
+    .map((t) => ({
+      value: t.id,
+      label: !lessonTypeId ? t.name : t.id === regularTeacherId ? `${t.name} (מורה קבוע)` : `${t.name} (מחליף)`,
+    }));
 
   // Any change to what is being booked invalidates an earlier answer from the server.
   function reset() {
@@ -150,7 +182,7 @@ export function BookLessonForm({
 
   function chooseStudent(id: string) {
     setStudentId(id);
-    const subjects = options.students.find((s) => s.id === id)?.subjects ?? [];
+    const subjects = (options.students.find((s) => s.id === id)?.subjects ?? []).filter((s) => !allowedTypes || allowedTypes.has(s.lessonTypeId));
     chooseSubject(subjects.length === 1 ? subjects[0].lessonTypeId : "", id);
   }
 
@@ -159,7 +191,7 @@ export function BookLessonForm({
     const s = options.students.find((x) => x.id === forStudent);
     const regular = s?.subjects.find((x) => x.lessonTypeId === id)?.regularTeacherId ?? "";
     // The regular teacher is the default only if they are active (inactive teachers are not listed).
-    setTeacherId(options.teachers.some((t) => t.id === regular) ? regular : "");
+    setTeacherId(fixedTeacher ? fixedTeacher.id : options.teachers.some((t) => t.id === regular) ? regular : "");
     setDuration(String(options.lessonTypes.find((lt) => lt.id === id)?.duration ?? ""));
     reset();
   }
@@ -225,6 +257,9 @@ export function BookLessonForm({
       (s) => s.teacher_id === effectiveTeacherId && s.day_of_week === day && (!s.valid_to || s.valid_to >= schoolToday()),
     );
   const singleUnavailable = Boolean(date && effectiveTeacherId) && !availableOnDate(date);
+
+  // A series is always booked with the regular teacher, so from a teacher's page it needs them to be that teacher.
+  const seriesBlocked = mode === "series" && Boolean(fixedTeacher && lessonTypeId) && regularTeacherId !== fixedTeacher?.id;
 
   const commonInput = { studentId, lessonTypeId, location, confirmOutsideHours: confirmHours };
 
@@ -339,7 +374,7 @@ export function BookLessonForm({
           name="teacherId"
           value={teacherId}
           placeholder={lessonTypeId ? "בחרו מורה" : "בחרו קודם תחום"}
-          disabled={!lessonTypeId}
+          disabled={!lessonTypeId || Boolean(fixedTeacher)}
           options={teacherOptions}
           onValueChange={(v) => {
             setTeacherId(v);
@@ -348,13 +383,19 @@ export function BookLessonForm({
           error={errors.teacherId}
         />
       ) : (
-        lessonTypeId && (
+        lessonTypeId &&
+        (seriesBlocked ? (
+          <Alert tone="warning">
+            {fixedTeacher?.name} אינו המורה הקבוע של התלמיד בתחום הזה. סדרת שיעורים נקבעת רק עם המורה הקבוע — אפשר לקבוע
+            שיעור בודד, או לשנות את המורה הקבוע בדף התלמיד.
+          </Alert>
+        ) : (
           <p className={styles.readonly}>
             <span className="text-secondary">מורה: </span>
             {teacher ? teacher.name : "המורה הקבוע אינו פעיל — לא ניתן ליצור סדרה"}
             <span className="text-secondary"> · סדרה נקבעת תמיד עם המורה הקבוע</span>
           </p>
-        )
+        ))
       )}
 
       {mode === "single" ? (
@@ -532,7 +573,7 @@ export function BookLessonForm({
         ))}
       </fieldset>
 
-      {availabilityText && (
+      {availabilityText && !seriesBlocked && (
         <div className={styles.help} aria-live="polite">
           <p className={styles.helpTitle}>זמינות {teacher?.name ?? "המורה"} ושעות הפעילות</p>
           {!availabilityText.anyAvailability && (
@@ -608,7 +649,7 @@ export function BookLessonForm({
         <Button
           type="submit"
           loading={pending}
-          disabled={(state.needsConfirm || (mode === "series" && previewNeedsConfirm)) && !confirmHours}
+          disabled={seriesBlocked || ((state.needsConfirm || (mode === "series" && previewNeedsConfirm)) && !confirmHours)}
         >
           {mode === "single" ? "שמירה" : preview ? "יצירת הסדרה" : "בדיקת מועדים"}
         </Button>

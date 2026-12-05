@@ -20,7 +20,8 @@ import { ADMIN_ROLES } from "@/lib/auth/roles";
 import { requireRole } from "@/lib/auth/session";
 import { loadTeacherAvailability } from "@/lib/availability/queries";
 import { STUDENT_STATUS_LABELS } from "@/lib/students/labels";
-import { loadHistoryLessons } from "@/lib/lessons/queries";
+import { loadBookingOptions, loadHistoryLessons } from "@/lib/lessons/queries";
+import { BookLessonDialog } from "@/components/lessons/BookLessonDialog";
 import { isMonth } from "@/lib/lessons/time";
 import { schoolToday } from "@/lib/students/age";
 import { ACCOUNT_LABELS, STATUS_LABELS, accountState, formatDate } from "@/lib/teachers/account";
@@ -65,6 +66,8 @@ export default async function TeacherDetailsPage({ params, searchParams }: PageP
   const active = teacher.status === "active";
   // An admin who also teaches: their teaching is turned off from their profile or the users screen.
   const isAdmin = Boolean(teacher.account) && teacher.account?.role !== "teacher";
+  // Lessons can only be booked with an active teacher.
+  const bookingOptions = active ? await loadBookingOptions(supabase) : null;
 
   return (
     <div className={stack.page}>
@@ -90,6 +93,9 @@ export default async function TeacherDetailsPage({ params, searchParams }: PageP
         subtitle={<Badge tone={STATUS_LABELS[teacher.status].tone}>{STATUS_LABELS[teacher.status].label}</Badge>}
         actions={
           <>
+            {bookingOptions && (
+              <BookLessonDialog options={bookingOptions} teacherId={teacher.id} variant="secondary" label="הוספת שיעורים" />
+            )}
             <TeacherDialog
               lessonTypes={lessonTypes ?? []}
               teacher={{
