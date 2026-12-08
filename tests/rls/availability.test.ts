@@ -281,6 +281,29 @@ describe.skipIf(!users)("RLS and RPCs for availability and closures (Development
       expect(slot!.valid_to).toBe(dayBefore.toISOString().slice(0, 10));
     });
 
+    it("an admin removing a slot the teacher asked to remove approves that request", async () => {
+      const { data: fresh } = await add(teacher, teacherIds.teacher, 2, "12:00", "14:00");
+      const { data: id } = await teacher.rpc("remove_availability", {
+        p_availability_id: fresh!, p_kind: "remove_weekly", p_date: nextWeekday(2), p_reason: "בקשת המורה",
+      });
+      const date = nextWeekday(2, 14);
+      const { data: sameId, error } = await admin.rpc("remove_availability", {
+        p_availability_id: fresh!, p_kind: "remove_weekly", p_date: date, p_reason: "",
+      });
+      expect(error).toBeNull();
+      expect(sameId).toBe(id);
+      const r = await requestOf(id!);
+      expect(r.status).toBe("approved");
+      expect(r.start_date).toBe(date);
+      expect(r.reason).toBe("בקשת המורה");
+      const { data: slot } = await service.from("teacher_availability").select("valid_to").eq("id", fresh!).single();
+      const dayBefore = new Date(`${date}T00:00:00Z`);
+      dayBefore.setUTCDate(dayBefore.getUTCDate() - 1);
+      expect(slot!.valid_to).toBe(dayBefore.toISOString().slice(0, 10));
+      const { count } = await service.from("availability_requests").select("id", { count: "exact", head: true }).eq("availability_id", fresh!);
+      expect(count).toBe(1);
+    });
+
     it("approving a one-time removal creates an absence; rejecting leaves everything as is", async () => {
       const { data: approveId } = await teacher.rpc("remove_availability", {
         p_availability_id: (await teacherSlot()).id, p_kind: "remove_once", p_date: nextWeekday(0, 14), p_reason: "",

@@ -275,7 +275,7 @@ export function LessonDetailsDialog({ lessonId, onClose, isAdmin, options }: Pro
               <LessonReminderDialog lessonId={ready.id} />
             )}
             {!isAdmin && scheduled && upcoming && !ready.pending_change_request_id && !sameDay && (
-              <Button variant="ghost" size="small" onClick={() => setDialog("request")}>
+              <Button variant="warning" size="small" onClick={() => setDialog("request")}>
                 בקשת שינוי או ביטול
               </Button>
             )}

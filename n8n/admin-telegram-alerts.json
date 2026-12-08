@@ -1,0 +1,103 @@
+{
+  "name": "Musicly — התראות מיידיות למנהלים בטלגרם",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "musicly-events",
+        "authentication": "headerAuth",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "0b6d6f3e-1c55-4d6b-9a52-6a1f3f0d1a01",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "musicly-events"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "app-url",
+              "name": "APP_URL",
+              "value": "http://localhost:3000",
+              "type": "string"
+            },
+            {
+              "id": "chat-id",
+              "name": "CHAT_ID",
+              "value": "REPLACE_WITH_GROUP_CHAT_ID",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "0b6d6f3e-1c55-4d6b-9a52-6a1f3f0d1a02",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.CHAT_ID }}",
+        "text": "={{ $(\"Webhook\").item.json.body.title }}\n{{ $(\"Webhook\").item.json.body.detail ? $(\"Webhook\").item.json.body.detail + \"\\n\" : \"\" }}מורה: {{ $(\"Webhook\").item.json.body.teacher }}\nמועד: {{ $(\"Webhook\").item.json.body.when }}\nלפתיחה באפליקציה: {{ $json.APP_URL + $(\"Webhook\").item.json.body.path }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true
+        }
+      },
+      "id": "0b6d6f3e-1c55-4d6b-9a52-6a1f3f0d1a03",
+      "name": "Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        480,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "all"
+  },
+  "active": false
+}

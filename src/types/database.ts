@@ -20,6 +20,7 @@ export type Database = {
           profile_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           delete_student_history?: boolean
           profile_id: string
@@ -49,6 +50,7 @@ export type Database = {
           tokens_out: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -86,6 +88,7 @@ export type Database = {
           updated_by: string | null
           version: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           lesson_id: string
@@ -141,6 +144,7 @@ export type Database = {
           new_values: Json | null
           old_values: Json | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -171,6 +175,55 @@ export type Database = {
           },
         ]
       }
+      automation_events: {
+        Row: {
+          attempts: number
+          created_at: string
+          dedupe_key: string
+          id: string
+          is_test: boolean
+          kind: string
+          last_error: string | null
+          locked_until: string | null
+          next_attempt_at: string
+          payload: NonNullable<Json>
+          request_id: number | null
+          sent_at: string | null
+          status: Database["public"]["Enums"]["automation_event_status"]
+        }
+        ComputedFields: never
+        Insert: {
+          attempts?: number
+          created_at?: string
+          dedupe_key: string
+          id?: string
+          is_test?: boolean
+          kind: string
+          last_error?: string | null
+          locked_until?: string | null
+          next_attempt_at?: string
+          payload?: NonNullable<Json>
+          request_id?: number | null
+          sent_at?: string | null
+          status?: Database["public"]["Enums"]["automation_event_status"]
+        }
+        Update: {
+          attempts?: number
+          created_at?: string
+          dedupe_key?: string
+          id?: string
+          is_test?: boolean
+          kind?: string
+          last_error?: string | null
+          locked_until?: string | null
+          next_attempt_at?: string
+          payload?: NonNullable<Json>
+          request_id?: number | null
+          sent_at?: string | null
+          status?: Database["public"]["Enums"]["automation_event_status"]
+        }
+        Relationships: []
+      }
       availability_requests: {
         Row: {
           availability_id: string | null
@@ -192,6 +245,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           availability_id?: string | null
           created_at?: string
@@ -274,13 +328,14 @@ export type Database = {
           locked_until: string | null
           next_attempt_at: string
           notification_id: string | null
-          payload: Json
+          payload: NonNullable<Json>
           provider_id: string | null
           sent_at: string | null
           status: Database["public"]["Enums"]["email_status"]
           to_email: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           created_at?: string
@@ -291,7 +346,7 @@ export type Database = {
           locked_until?: string | null
           next_attempt_at?: string
           notification_id?: string | null
-          payload?: Json
+          payload?: NonNullable<Json>
           provider_id?: string | null
           sent_at?: string | null
           status?: Database["public"]["Enums"]["email_status"]
@@ -308,7 +363,7 @@ export type Database = {
           locked_until?: string | null
           next_attempt_at?: string
           notification_id?: string | null
-          payload?: Json
+          payload?: NonNullable<Json>
           provider_id?: string | null
           sent_at?: string | null
           status?: Database["public"]["Enums"]["email_status"]
@@ -361,6 +416,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           apply_from?: string | null
           created_at?: string
@@ -497,6 +553,7 @@ export type Database = {
           token_hash: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -547,15 +604,16 @@ export type Database = {
           job: string
           ok: boolean
           started_at: string
-          summary: Json
+          summary: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           finished_at?: string
           id?: never
           job: string
           ok: boolean
           started_at?: string
-          summary?: Json
+          summary?: NonNullable<Json>
         }
         Update: {
           finished_at?: string
@@ -563,7 +621,7 @@ export type Database = {
           job?: string
           ok?: boolean
           started_at?: string
-          summary?: Json
+          summary?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -587,6 +645,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           counter_date?: string | null
           counter_start_time?: string | null
@@ -664,6 +723,7 @@ export type Database = {
           teacher_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           lesson_id: string
           mode: Database["public"]["Enums"]["reminder_mode"]
@@ -715,6 +775,7 @@ export type Database = {
           teacher_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -800,6 +861,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           color: string
           created_at?: string
@@ -844,7 +906,10 @@ export type Database = {
           teacher_id: string
           updated_at: string
           version: number
+          lesson_notice: Json | null
+          lesson_snapshot: Json | null
         }
+        ComputedFields: "lesson_notice" | "lesson_snapshot"
         Insert: {
           attention_reason?:
             | Database["public"]["Enums"]["attention_reason"]
@@ -955,6 +1020,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           channel?: Database["public"]["Enums"]["notification_channel"]
           updated_at?: string
@@ -984,11 +1050,12 @@ export type Database = {
           entity: string | null
           entity_id: string | null
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           read_at: string | null
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           archived_at?: string | null
           category: Database["public"]["Enums"]["notification_category"]
@@ -997,7 +1064,7 @@ export type Database = {
           entity?: string | null
           entity_id?: string | null
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           read_at?: string | null
           type: string
           user_id: string
@@ -1010,7 +1077,7 @@ export type Database = {
           entity?: string | null
           entity_id?: string | null
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           read_at?: string | null
           type?: string
           user_id?: string
@@ -1033,6 +1100,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           close_time: string
           day_of_week: number
@@ -1069,6 +1137,7 @@ export type Database = {
           status: Database["public"]["Enums"]["user_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -1102,6 +1171,7 @@ export type Database = {
           offset_minutes: number
           teacher_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           due_at: string
@@ -1142,6 +1212,7 @@ export type Database = {
           teacher_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           enabled?: boolean
           offsets_minutes?: number[]
@@ -1179,6 +1250,7 @@ export type Database = {
           status: Database["public"]["Enums"]["closure_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cancelled_at?: string | null
           cancelled_by?: string | null
@@ -1234,6 +1306,7 @@ export type Database = {
           student_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           email?: string | null
           parent_email?: string | null
@@ -1273,6 +1346,7 @@ export type Database = {
           student_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1333,6 +1407,7 @@ export type Database = {
           status: Database["public"]["Enums"]["user_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           anonymized_at?: string | null
           birth_date?: string | null
@@ -1388,6 +1463,7 @@ export type Database = {
           start_time: string | null
           teacher_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           end_date: string
@@ -1438,6 +1514,7 @@ export type Database = {
           valid_from: string
           valid_to: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1484,6 +1561,7 @@ export type Database = {
           lesson_type_id: string
           teacher_id: string
         }
+        ComputedFields: never
         Insert: {
           lesson_type_id: string
           teacher_id: string
@@ -1524,6 +1602,7 @@ export type Database = {
           status: Database["public"]["Enums"]["user_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           anonymized_at?: string | null
           created_at?: string
@@ -1578,7 +1657,10 @@ export type Database = {
         Args: { p_token_hash: string; p_user_id: string }
         Returns: Database["public"]["Enums"]["user_role"]
       }
-      activate_or_notify_students: { Args: never; Returns: number }
+      activate_or_notify_students: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       add_availability: {
         Args: {
           p_day: number
@@ -1685,6 +1767,7 @@ export type Database = {
           unreported: number
         }[]
       }
+      automation_when: { Args: { p_at: string }; Returns: string }
       availability_impacted_lessons: {
         Args: { p_request_id: string }
         Returns: string[]
@@ -1714,7 +1797,10 @@ export type Database = {
         }
         Returns: Json
       }
-      can_delete_student_history: { Args: never; Returns: boolean }
+      can_delete_student_history: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
       cancel_availability_request: {
         Args: { p_id: string; p_version: number }
         Returns: undefined
@@ -1776,7 +1862,7 @@ export type Database = {
           locked_until: string | null
           next_attempt_at: string
           notification_id: string | null
-          payload: Json
+          payload: NonNullable<Json>
           provider_id: string | null
           sent_at: string | null
           status: Database["public"]["Enums"]["email_status"]
@@ -1838,9 +1924,9 @@ export type Database = {
         }
         Returns: Json
       }
-      current_teacher_id: { Args: never; Returns: string }
+      current_teacher_id: { Args: Record<PropertyKey, never>; Returns: string }
       current_user_role: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["user_role"]
       }
       decide_availability_request: {
@@ -1877,7 +1963,14 @@ export type Database = {
         Args: { p_lesson_id: string; p_series_id: string }
         Returns: number
       }
-      dispatch_due_reminders: { Args: never; Returns: number }
+      dispatch_automation_events: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      dispatch_due_reminders: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       do_cancel_lesson: {
         Args: {
           p_lesson_id: string
@@ -1915,10 +2008,31 @@ export type Database = {
         Args: { p_lesson_type_ids: string[]; p_profile_id: string }
         Returns: string
       }
-      expire_exception_requests: { Args: never; Returns: number }
-      expire_lesson_change_requests: { Args: never; Returns: number }
-      expire_pending_requests: { Args: never; Returns: number }
-      extend_recurring_lessons: { Args: never; Returns: number }
+      enqueue_automation_event: {
+        Args: {
+          p_dedupe: string
+          p_kind: string
+          p_payload: Json
+          p_teacher: string
+        }
+        Returns: undefined
+      }
+      expire_exception_requests: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      expire_lesson_change_requests: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      expire_pending_requests: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      extend_recurring_lessons: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       extend_series: {
         Args: { p_end_date: string; p_resume_from: string; p_series_id: string }
         Returns: Json
@@ -1970,8 +2084,8 @@ export type Database = {
           version: number
         }[]
       }
-      inactive_teacher_id: { Args: never; Returns: string }
-      is_admin: { Args: never; Returns: boolean }
+      inactive_teacher_id: { Args: Record<PropertyKey, never>; Returns: string }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_admin_teacher: { Args: { p_teacher_id: string }; Returns: boolean }
       is_my_student: { Args: { p_student_id: string }; Returns: boolean }
       is_quarter_hour: { Args: { p_time: string }; Returns: boolean }
@@ -1999,11 +2113,21 @@ export type Database = {
         Returns: string
       }
       lesson_notice: {
-        Args: { p_lesson: Database["public"]["Tables"]["lessons"]["Row"] }
+        Args: {
+          p_lesson: Omit<
+            Database["public"]["Tables"]["lessons"]["Row"],
+            Database["public"]["Tables"]["lessons"]["ComputedFields"]
+          >
+        }
         Returns: Json
       }
       lesson_snapshot: {
-        Args: { p_lesson: Database["public"]["Tables"]["lessons"]["Row"] }
+        Args: {
+          p_lesson: Omit<
+            Database["public"]["Tables"]["lessons"]["Row"],
+            Database["public"]["Tables"]["lessons"]["ComputedFields"]
+          >
+        }
         Returns: Json
       }
       lesson_type_delete_info: { Args: { p_id: string }; Returns: Json }
@@ -2012,7 +2136,7 @@ export type Database = {
         Returns: Json
       }
       list_attention_lessons: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           attention_reason: Database["public"]["Enums"]["attention_reason"]
           color: string
@@ -2187,7 +2311,7 @@ export type Database = {
         }[]
       }
       list_open_invitations: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           email: string
           expires_at: string
@@ -2222,7 +2346,7 @@ export type Database = {
         }[]
       }
       list_teacher_names: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           full_name: string
           id: string
@@ -2256,7 +2380,10 @@ export type Database = {
         Args: { p_kind: string; p_rows: number }
         Returns: undefined
       }
-      mark_all_notifications_read: { Args: never; Returns: number }
+      mark_all_notifications_read: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       mark_notifications_read: { Args: { p_ids: string[] }; Returns: number }
       notify: {
         Args: {
@@ -2284,11 +2411,20 @@ export type Database = {
         }
         Returns: number
       }
-      notify_unreported_attendance: { Args: never; Returns: number }
+      notify_unreported_attendance: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       overlap_error: { Args: { p_constraint: string }; Returns: string }
-      person_maintenance_on: { Args: never; Returns: undefined }
+      person_maintenance_on: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       pick_lesson_type_color: { Args: { p_palette: string[] }; Returns: string }
-      ping_email_dispatcher: { Args: never; Returns: boolean }
+      ping_email_dispatcher: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
       preview_lesson_change: {
         Args: {
           p_date: string
@@ -2325,7 +2461,10 @@ export type Database = {
         Args: { p_end_date: string; p_resume_from: string; p_series_id: string }
         Returns: Json
       }
-      purge_soft_deleted_records: { Args: never; Returns: number }
+      purge_soft_deleted_records: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       purge_student: { Args: { p_id: string }; Returns: undefined }
       purge_teacher: { Args: { p_id: string }; Returns: undefined }
       remove_availability: {
@@ -2380,10 +2519,13 @@ export type Database = {
         Returns: string
       }
       require_admin: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["user_role"]
       }
-      require_super_admin: { Args: never; Returns: undefined }
+      require_super_admin: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       require_teaching_manager: {
         Args: { p_profile_id: string }
         Returns: undefined
@@ -2473,7 +2615,7 @@ export type Database = {
         }
         Returns: string
       }
-      school_today: { Args: never; Returns: string }
+      school_today: { Args: Record<PropertyKey, never>; Returns: string }
       series_extend_plan: {
         Args: { p_from: string; p_series: string; p_until: string }
         Returns: {
@@ -2685,6 +2827,14 @@ export type Database = {
         | "teacher_absent"
         | "availability_removed"
         | "series_change_conflict"
+      automation_event_status:
+        | "pending"
+        | "sending"
+        | "sent"
+        | "failed"
+        | "unknown"
+        | "skipped_test"
+        | "expired"
       availability_request_kind: "remove_weekly" | "remove_once" | "absence"
       cancel_source:
         | "admin"
@@ -2860,6 +3010,15 @@ export const Constants = {
         "teacher_absent",
         "availability_removed",
         "series_change_conflict",
+      ],
+      automation_event_status: [
+        "pending",
+        "sending",
+        "sent",
+        "failed",
+        "unknown",
+        "skipped_test",
+        "expired",
       ],
       availability_request_kind: ["remove_weekly", "remove_once", "absence"],
       cancel_source: [

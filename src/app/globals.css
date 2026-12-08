@@ -41,6 +41,8 @@
   --color-success-bg: #ecfdf5;
   --color-warning-text: #92400e;
   --color-warning-bg: #fffbeb;
+  --color-warning-bg-strong: #fef3c7;
+  --color-warning-bg-strong-hover: #fde68a;
   --color-error-text: #b91c1c;
   --color-error-bg: #fef2f2;
   --color-info-text: #075985;

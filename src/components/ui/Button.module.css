@@ -66,6 +66,15 @@
   background: var(--color-error-bg-hover);
 }
 
+.warning {
+  background: var(--color-warning-bg-strong);
+  color: var(--color-warning-text);
+}
+
+.warning:hover:not(:disabled) {
+  background: var(--color-warning-bg-strong-hover);
+}
+
 .ghost {
   background: transparent;
   /* Darker than the secondary text colour so small ghost buttons keep 4.5:1 contrast on tinted rows. */

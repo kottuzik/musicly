@@ -46,7 +46,7 @@ export function LessonReminderDialog({ lessonId }: { lessonId: string }) {
 
   return (
     <>
-      <Button variant="ghost" size="small" onClick={() => setOpen(true)}>
+      <Button variant="secondary" size="small" onClick={() => setOpen(true)}>
         תזכורת לשיעור
       </Button>
       <Dialog open={open} onOpenChange={setOpen} title="תזכורת לשיעור הזה">

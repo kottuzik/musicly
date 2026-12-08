@@ -93,7 +93,7 @@ describe("notification texts", () => {
   });
 
   it("links requests to the role's own area", () => {
-    expect(describeNotification(row("change_request_new", { kind: "cancel" }), "/admin").href).toBe("/admin/requests");
+    expect(describeNotification(row("change_request_new", { kind: "cancel" }), "/admin").href).toBe("/admin/requests?section=changes");
     expect(describeNotification(row("approval_request_new", {}), "/teacher").href).toBe("/teacher/requests");
   });
 
