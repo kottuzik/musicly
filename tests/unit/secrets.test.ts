@@ -33,9 +33,15 @@ describe("secret key isolation", () => {
     expect(readFileSync(readers[0], "utf8")).toContain('import "server-only"');
     const clients = sourceFiles().filter((f) => {
       const source = readFileSync(f, "utf8");
-      return source.includes('"use client"') && /@\/lib\/assistant\/(provider|tools|run)/.test(source);
+      return source.includes('"use client"') && /@\/lib\/assistant\/(provider|tools|run|n8n)/.test(source);
     });
     expect(clients).toEqual([]);
+  });
+
+  it("keeps the n8n assistant secret on the server: only the n8n client reads it", () => {
+    const readers = sourceFiles().filter((f) => /N8N_ASSISTANT_SECRET/.test(readFileSync(f, "utf8")));
+    expect(readers.sort()).toEqual([join("src", "lib", "assistant", "n8n.ts")]);
+    expect(readFileSync(readers[0], "utf8")).toContain('import "server-only"');
   });
 
   it("keeps NEXT_PUBLIC variables limited to URL, publishable key and site URL", () => {

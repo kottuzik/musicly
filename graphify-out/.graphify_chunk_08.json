@@ -1,0 +1,520 @@
+{
+ "nodes": [
+  {
+   "id": "assets_both_m_image",
+   "label": "Male teacher avatar - guitar and piano (both): curly-haired man in denim shirt holding acoustic guitar, gesturing at piano, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_both_w_image",
+   "label": "Female teacher avatar - guitar and piano (both): long-haired woman in white shirt with acoustic guitar beside piano, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-w.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_guitar_m_image",
+   "label": "Male teacher avatar - guitar: man in denim shirt playing acoustic guitar, eyes closed, music notes, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/guitar-m.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_guitar_w_image",
+   "label": "Female teacher avatar - guitar: woman in green shirt with hair bun playing classical guitar, music notes, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/guitar-w.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_hero_image_image",
+   "label": "Hero image: minimalist home music room with digital piano on X-stand, bench, classical guitar on stand, framed sheet music, plant (photo-realistic)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/hero-image.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_logo_music_image",
+   "label": "Music logo: black line-art heart shape combining piano keys, acoustic guitar, treble clef, notes and sound wave",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_mazlul_bg_desktop_2x_image",
+   "label": "Desktop background (2x, 2880x1800): pale lavender gradient with wavy staff of dark music notes along bottom and blurred pink/purple/cyan bokeh dots and note top-right",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_mazlul_bg_mobile_3x_image",
+   "label": "Mobile background (3x, tall portrait): same lavender gradient, bokeh dots top-right, shorter wavy note staff at bottom",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-mobile@3x.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_mazlul_bg_tablet_2x_image",
+   "label": "Tablet background (2x, 1640x2360): same lavender gradient, bokeh dots top-right, wavy note staff at bottom",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-tablet@2x.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_piano_m_image",
+   "label": "Male teacher avatar - piano: man in black shirt playing grand piano, eyes closed, music notes, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/piano-m.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_piano_w_image",
+   "label": "Female teacher avatar - piano: long-haired woman in rust sweater playing grand piano, music notes, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/piano-w.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_vocal_m_image",
+   "label": "Male teacher avatar - vocal: man in denim shirt with headphones singing into studio condenser mic, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/vocal-m.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_vocal_w_image",
+   "label": "Female teacher avatar - vocal: long-haired woman in lavender shirt with headphones singing into studio mic, circular illustration",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/vocal-w.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "src_app_icon_image",
+   "label": "App favicon (icon.svg): black eighth note on white rounded square, 32x32",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/src/app/icon.svg",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_both_m_instrument_avatar_set",
+   "label": "Teacher instrument avatar set (instrument x gender: guitar, piano, vocal, both x m/w)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_mazlul_bg_desktop_2x_responsive_background_set",
+   "label": "Responsive background set (mazlul: desktop/tablet/mobile breakpoints)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "assets_logo_music_brand_identity",
+   "label": "Musicly brand identity / music iconography",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "assets_both_m_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_w_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_guitar_m_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/guitar-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_guitar_w_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/guitar-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_piano_m_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/piano-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_piano_w_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/piano-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_vocal_m_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/vocal-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_vocal_w_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/vocal-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_m_image",
+   "target": "assets_both_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_guitar_m_image",
+   "target": "assets_guitar_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/guitar-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_piano_m_image",
+   "target": "assets_piano_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/piano-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_vocal_m_image",
+   "target": "assets_vocal_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/vocal-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_m_image",
+   "target": "assets_guitar_m_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_m_image",
+   "target": "assets_piano_m_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_w_image",
+   "target": "assets_guitar_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_both_w_image",
+   "target": "assets_piano_w_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-w.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_mazlul_bg_desktop_2x_image",
+   "target": "assets_mazlul_bg_desktop_2x_responsive_background_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_mazlul_bg_tablet_2x_image",
+   "target": "assets_mazlul_bg_desktop_2x_responsive_background_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-tablet@2x.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_mazlul_bg_mobile_3x_image",
+   "target": "assets_mazlul_bg_desktop_2x_responsive_background_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-mobile@3x.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_mazlul_bg_desktop_2x_image",
+   "target": "assets_mazlul_bg_tablet_2x_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_mazlul_bg_tablet_2x_image",
+   "target": "assets_mazlul_bg_mobile_3x_image",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-tablet@2x.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_logo_music_image",
+   "target": "assets_logo_music_brand_identity",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "src_app_icon_image",
+   "target": "assets_logo_music_brand_identity",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/src/app/icon.svg",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "src_app_icon_image",
+   "target": "assets_logo_music_image",
+   "relation": "conceptually_related_to",
+   "confidence": "AMBIGUOUS",
+   "confidence_score": 0.3,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/src/app/icon.svg",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_hero_image_image",
+   "target": "assets_logo_music_brand_identity",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/hero-image.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "assets_logo_music_image",
+   "target": "assets_both_m_instrument_avatar_set",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.55,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "teacher_avatar_set",
+   "label": "Teacher avatars by instrument and gender",
+   "nodes": [
+    "assets_both_m_image",
+    "assets_both_w_image",
+    "assets_guitar_m_image",
+    "assets_guitar_w_image",
+    "assets_piano_m_image",
+    "assets_piano_w_image",
+    "assets_vocal_m_image",
+    "assets_vocal_w_image",
+    "assets_both_m_instrument_avatar_set"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp"
+  },
+  {
+   "id": "responsive_background_set",
+   "label": "Mazlul responsive background per breakpoint",
+   "nodes": [
+    "assets_mazlul_bg_desktop_2x_image",
+    "assets_mazlul_bg_tablet_2x_image",
+    "assets_mazlul_bg_mobile_3x_image",
+    "assets_mazlul_bg_desktop_2x_responsive_background_set"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png"
+  },
+  {
+   "id": "brand_visuals",
+   "label": "Brand visuals: logo, favicon, hero",
+   "nodes": [
+    "assets_logo_music_image",
+    "src_app_icon_image",
+    "assets_hero_image_image",
+    "assets_logo_music_brand_identity"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "/Users/evasokolovsky/Claude/musicly/assets/both-m.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/both-w.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/guitar-m.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/guitar-w.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/hero-image.png": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/logo-music.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-desktop@2x.png": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-mobile@3x.png": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/mazlul-bg-tablet@2x.png": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/piano-m.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/piano-w.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/vocal-m.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/assets/vocal-w.webp": 1,
+  "/Users/evasokolovsky/Claude/musicly/src/app/icon.svg": 1
+ }
+}

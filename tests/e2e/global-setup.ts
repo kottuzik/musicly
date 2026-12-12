@@ -1,5 +1,6 @@
 import { cleanupNotificationsSince } from "../cleanup-notifications";
 import { loadTestUsers } from "../test-users";
+import { startFakeN8n } from "./fake-n8n";
 import { startFakeOpenAi } from "./fake-openai";
 import { removeStaleTestData } from "./stale-data";
 
@@ -10,8 +11,10 @@ export default async function globalSetup() {
   await removeStaleTestData();
   const startedAt = new Date().toISOString();
   const fakeOpenAi = await startFakeOpenAi();
+  const fakeN8n = await startFakeN8n();
   return async () => {
     fakeOpenAi.close();
+    fakeN8n.close();
     await cleanupNotificationsSince(startedAt);
   };
 }

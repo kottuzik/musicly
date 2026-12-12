@@ -2,6 +2,7 @@ import { z } from "zod";
 import { ADMIN_ROLES, hasAppAccess } from "@/lib/auth/roles";
 import { getCurrentProfile } from "@/lib/auth/session";
 import { ASSISTANT_ERRORS, rateLimitMessage } from "@/lib/assistant/messages";
+import { askN8n, assistantEngine, n8nConfig, N8N_TIMEOUT_MS } from "@/lib/assistant/n8n";
 import { AssistantError, openAiProvider } from "@/lib/assistant/provider";
 import { runAssistant, TIMEOUT_MS } from "@/lib/assistant/run";
 import { schoolToday } from "@/lib/students/age";
@@ -26,6 +27,7 @@ function limit(name: string, fallback: number) {
 }
 
 // The admin assistant. The role is read from the database; a teacher never reaches the AI service.
+// It runs through n8n, unless ASSISTANT_ENGINE=beta brings back the in-app version (ADR-25).
 // Nothing about the conversation is stored or logged - only that a request happened, and its size.
 export async function POST(request: Request) {
   const origin = request.headers.get("origin");
@@ -42,8 +44,10 @@ export async function POST(request: Request) {
     return json({ error: "invalid_input", message: ASSISTANT_ERRORS.invalid_input }, 422);
   }
 
-  const provider = openAiProvider();
-  if (!provider) return json({ error: "ai_not_configured", message: ASSISTANT_ERRORS.ai_not_configured }, 503);
+  const engine = assistantEngine();
+  const n8n = engine === "n8n" ? n8nConfig() : null;
+  const provider = engine === "beta" ? openAiProvider() : null;
+  if (!n8n && !provider) return json({ error: "ai_not_configured", message: ASSISTANT_ERRORS.ai_not_configured }, 503);
 
   const supabase = await createClient();
   const { data: usageId, error: reserveError } = await supabase.rpc("ai_reserve_request", {
@@ -59,18 +63,13 @@ export async function POST(request: Request) {
   }
 
   const timeout = new AbortController();
-  const timer = setTimeout(() => timeout.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => timeout.abort(), n8n ? N8N_TIMEOUT_MS : TIMEOUT_MS);
   let outcome = "ok";
   let tokensIn = 0;
   let tokensOut = 0;
   try {
-    const result = await runAssistant({
-      provider,
-      supabase,
-      history: parsed.data.messages,
-      today: schoolToday(),
-      signal: timeout.signal,
-    });
+    const request = { supabase, history: parsed.data.messages, today: schoolToday(), signal: timeout.signal };
+    const result = n8n ? await askN8n({ ...request, config: n8n }) : await runAssistant({ ...request, provider: provider! });
     tokensIn = result.tokensIn;
     tokensOut = result.tokensOut;
     return json({ answer: result.answer, slots: result.slots }, 200);

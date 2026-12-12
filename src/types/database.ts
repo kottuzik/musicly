@@ -77,6 +77,42 @@ export type Database = {
           },
         ]
       }
+      assistant_tickets: {
+        Row: {
+          calls: number
+          created_at: string
+          expires_at: string
+          id: string
+          slots: NonNullable<Json>
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          calls?: number
+          created_at?: string
+          expires_at?: string
+          id?: string
+          slots?: NonNullable<Json>
+          user_id: string
+        }
+        Update: {
+          calls?: number
+          created_at?: string
+          expires_at?: string
+          id?: string
+          slots?: NonNullable<Json>
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "assistant_tickets_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       attendance: {
         Row: {
           created_at: string
@@ -1860,6 +1896,36 @@ export type Database = {
       }
       archive_all_notifications: { Args: { p_tab: string }; Returns: number }
       archive_notifications: { Args: { p_ids: string[] }; Returns: number }
+      assistant_date: { Args: { p_args: Json; p_key: string }; Returns: string }
+      assistant_fail: { Args: { p_message: string }; Returns: undefined }
+      assistant_issue_ticket: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
+      assistant_lesson_type: {
+        Args: { p_input: string }
+        Returns: Record<string, unknown>
+      }
+      assistant_person: {
+        Args: { p_input: string; p_kind: string }
+        Returns: Record<string, unknown>
+      }
+      assistant_text: {
+        Args: {
+          p_args: Json
+          p_key: string
+          p_max?: number
+          p_required: boolean
+        }
+        Returns: string
+      }
+      assistant_ticket_slots: { Args: { p_ticket: string }; Returns: Json }
+      assistant_time: { Args: { p_args: Json; p_key: string }; Returns: string }
+      assistant_tool: {
+        Args: { p_args: Json; p_ticket: string; p_tool: string }
+        Returns: Json
+      }
+      assistant_weekday: { Args: { p_date: string }; Returns: string }
       attendance_summary: {
         Args: { p_from: string; p_teacher_id: string; p_to: string }
         Returns: {

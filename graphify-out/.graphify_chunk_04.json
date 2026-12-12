@@ -1,0 +1,1484 @@
+{
+ "nodes": [
+  {
+   "id": "docs_מדריך_למשתמש_guide",
+   "label": "Musicly User Guide (Admins and Teachers)",
+   "file_type": "paper",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_musicly_app",
+   "label": "Musicly music school management app",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Centralizes students, teachers, subjects, availability, lessons, attendance and requests; Hebrew, works on desktop and phone, live updates without refresh"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_super_admin",
+   "label": "Super Admin role",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_admin",
+   "label": "Admin role",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_teacher",
+   "label": "Teacher role",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_no_student_accounts",
+   "label": "Students and parents have no accounts",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_signup_link",
+   "label": "Personal signup link (7 days, single use)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Link is shown once; if lost, generate a new one"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_login_flow",
+   "label": "Login and forgot password flow",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_profile",
+   "label": "Profile screen (personal details, preferences, change password)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_notifications",
+   "label": "Notifications (activity, system messages, archive)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_admin_home",
+   "label": "Admin home dashboard",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_school_setup_flow",
+   "label": "School setup flow (hours, subjects, closures, teachers, students)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_operating_hours",
+   "label": "Operating hours settings",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Teachers can only set availability within these hours"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_subjects",
+   "label": "Subjects of study (default lesson duration, color)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_closure_days",
+   "label": "Closure days (holidays and special closures)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "No holiday closes automatically; lessons marked 'not held - closure day'"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_teachers_mgmt",
+   "label": "Teachers management screen",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_students_mgmt",
+   "label": "Students management screen (level, subjects, regular teacher)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_scheduling",
+   "label": "Lesson scheduling (single lesson or weekly series)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "System blocks overlapping scheduling of a teacher or student"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_series",
+   "label": "Weekly lesson series",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "A series is always with the student's regular teacher"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_location",
+   "label": "Lesson location (school or Zoom label)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Marker only; no Zoom meeting is created"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_out_of_availability_approval",
+   "label": "Out-of-availability teacher approval",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Slot outside teacher availability is not saved until the teacher approves"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_calendar",
+   "label": "Calendar (day/week/month, filters)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_needs_attention",
+   "label": "'Needs attention' lesson marking",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_actions",
+   "label": "Lesson actions (change, cancel, restore, stop/extend series, keep as is)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_attendance",
+   "label": "Attendance reporting (held, student absent, teacher absent)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_ics_export",
+   "label": "Add to device calendar file (non-updating)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_requests",
+   "label": "Requests screen (availability/absences, out-of-availability, lesson change/cancel)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_teacher_availability",
+   "label": "Teacher availability ranges",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Extending hours takes effect immediately; shortening/removing requires admin approval"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_teacher_absence",
+   "label": "Teacher absence report",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Takes effect only after admin approval"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_inactive_status",
+   "label": "Inactive teacher/student status",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_delete_restore",
+   "label": "Delete and restore (30-day recently deleted)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_history_deletion",
+   "label": "Permanent lesson history deletion (permission-gated)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Irreversible; for students only super admin or admin with permission"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_activity_history",
+   "label": "Activity history (who did what and when)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_reports",
+   "label": "Reports (lessons and attendance by teacher and subject)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_csv_export",
+   "label": "CSV and timetable export",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_ai_assistant",
+   "label": "AI assistant (sparkles button)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Read-only suggestions; sends only names and dates to external AI, conversation not saved"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_admin_teaches",
+   "label": "Admin who also teaches ('My teaching')",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_admin_management",
+   "label": "Admin management (add, permissions, remove, transfer super admin role)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_teacher_home",
+   "label": "Teacher home screen",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_change_request",
+   "label": "Teacher request to change or cancel a lesson",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Can be sent until the day before the lesson"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_my_students",
+   "label": "My students (teacher view, edit professional info)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "docs_מדריך_למשתמש_lesson_reminders",
+   "label": "Lesson reminders (24h, 12h, 2h, 1h, custom 5min-7days)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Off by default"
+  },
+  {
+   "id": "docs_מדריך_למשתמש_email_preference",
+   "label": "Notification channel preference (in-app or also email)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_musicly_app",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_super_admin",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_admin",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_teacher",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_no_student_accounts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_signup_link",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_login_flow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_profile",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_notifications",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_admin_home",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_school_setup_flow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_operating_hours",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_subjects",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_closure_days",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_teachers_mgmt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_students_mgmt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_scheduling",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_series",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_location",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_out_of_availability_approval",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_calendar",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_needs_attention",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_actions",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_attendance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_ics_export",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_teacher_availability",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_teacher_absence",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_inactive_status",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_delete_restore",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_history_deletion",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_activity_history",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_reports",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_csv_export",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_ai_assistant",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_admin_teaches",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_admin_management",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_teacher_home",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_change_request",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_my_students",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_lesson_reminders",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_guide",
+   "target": "docs_מדריך_למשתמש_email_preference",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_musicly_app",
+   "target": "docs_מדריך_למשתמש_super_admin",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_musicly_app",
+   "target": "docs_מדריך_למשתמש_admin",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_musicly_app",
+   "target": "docs_מדריך_למשתמש_teacher",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_musicly_app",
+   "target": "docs_מדריך_למשתמש_no_student_accounts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_super_admin",
+   "target": "docs_מדריך_למשתמש_admin_management",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_admin_home",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_school_setup_flow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_reports",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_ai_assistant",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin",
+   "target": "docs_מדריך_למשתמש_admin_teaches",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_teacher_home",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_teacher_availability",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_teacher_absence",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_lesson_change_request",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_my_students",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher",
+   "target": "docs_מדריך_למשתמש_lesson_reminders",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_signup_link",
+   "target": "docs_מדריך_למשתמש_login_flow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teachers_mgmt",
+   "target": "docs_מדריך_למשתמש_signup_link",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin_management",
+   "target": "docs_מדריך_למשתמש_signup_link",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_school_setup_flow",
+   "target": "docs_מדריך_למשתמש_operating_hours",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_school_setup_flow",
+   "target": "docs_מדריך_למשתמש_subjects",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_school_setup_flow",
+   "target": "docs_מדריך_למשתמש_closure_days",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_school_setup_flow",
+   "target": "docs_מדריך_למשתמש_teachers_mgmt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_school_setup_flow",
+   "target": "docs_מדריך_למשתמש_students_mgmt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher_availability",
+   "target": "docs_מדריך_למשתמש_operating_hours",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_scheduling",
+   "target": "docs_מדריך_למשתמש_lesson_series",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_scheduling",
+   "target": "docs_מדריך_למשתמש_lesson_location",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_scheduling",
+   "target": "docs_מדריך_למשתמש_out_of_availability_approval",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_out_of_availability_approval",
+   "target": "docs_מדריך_למשתמש_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_calendar",
+   "target": "docs_מדריך_למשתמש_lesson_actions",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_actions",
+   "target": "docs_מדריך_למשתמש_attendance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_actions",
+   "target": "docs_מדריך_למשתמש_ics_export",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_actions",
+   "target": "docs_מדריך_למשתמש_needs_attention",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher_absence",
+   "target": "docs_מדריך_למשתמש_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_change_request",
+   "target": "docs_מדריך_למשתמש_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_inactive_status",
+   "target": "docs_מדריך_למשתמש_needs_attention",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_delete_restore",
+   "target": "docs_מדריך_למשתמש_history_deletion",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin_home",
+   "target": "docs_מדריך_למשתמש_activity_history",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin_home",
+   "target": "docs_מדריך_למשתמש_attendance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_profile",
+   "target": "docs_מדריך_למשתמש_email_preference",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_profile",
+   "target": "docs_מדריך_למשתמש_lesson_reminders",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_profile",
+   "target": "docs_מדריך_למשתמש_admin_teaches",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_email_preference",
+   "target": "docs_מדריך_למשתמש_notifications",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_reports",
+   "target": "docs_מדריך_למשתמש_csv_export",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_admin_management",
+   "target": "docs_מדריך_למשתמש_history_deletion",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_series",
+   "target": "docs_מדריך_למשתמש_students_mgmt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher_availability",
+   "target": "docs_מדריך_למשתמש_out_of_availability_approval",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_teacher_availability",
+   "target": "docs_מדריך_למשתמש_needs_attention",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_ai_assistant",
+   "target": "docs_מדריך_למשתמש_lesson_scheduling",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_lesson_reminders",
+   "target": "docs_מדריך_למשתמש_notifications",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "docs_מדריך_למשתמש_closure_days",
+   "target": "docs_מדריך_למשתמש_lesson_actions",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "school_onboarding_flow",
+   "label": "School setup order: operating hours, subjects, closure days, teachers, students",
+   "nodes": [
+    "docs_מדריך_למשתמש_school_setup_flow",
+    "docs_מדריך_למשתמש_operating_hours",
+    "docs_מדריך_למשתמש_subjects",
+    "docs_מדריך_למשתמש_closure_days",
+    "docs_מדריך_למשתמש_teachers_mgmt",
+    "docs_מדריך_למשתמש_students_mgmt"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf"
+  },
+  {
+   "id": "out_of_availability_request_flow",
+   "label": "Scheduling outside availability goes to teacher approval via requests",
+   "nodes": [
+    "docs_מדריך_למשתמש_lesson_scheduling",
+    "docs_מדריך_למשתמש_out_of_availability_approval",
+    "docs_מדריך_למשתמש_teacher_availability",
+    "docs_מדריך_למשתמש_requests"
+   ],
+   "relation": "participate_in",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf"
+  },
+  {
+   "id": "lesson_lifecycle",
+   "label": "Lesson lifecycle: schedule, calendar actions, attendance",
+   "nodes": [
+    "docs_מדריך_למשתמש_lesson_scheduling",
+    "docs_מדריך_למשתמש_calendar",
+    "docs_מדריך_למשתמש_lesson_actions",
+    "docs_מדריך_למשתמש_attendance"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "/Users/evasokolovsky/Claude/musicly/docs/מדריך-למשתמש.pdf": 6
+ }
+}

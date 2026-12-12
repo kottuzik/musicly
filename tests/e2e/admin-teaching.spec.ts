@@ -134,8 +134,10 @@ test.describe("an admin who also teaches", () => {
 
     // In the teachers list, with the admin label and without deletion.
     await page.goto("/admin/teachers");
-    const row = page.getByRole("row").filter({ has: page.getByRole("link", { name: /.+/ }) }).filter({ hasText: "גם מנהל/ת" });
+    // Only the test admin's own row: other admins in Development may teach too.
+    const row = page.getByRole("row").filter({ has: page.locator(`a[href="/admin/teachers/${teacherId}"]`) });
     await expect(row).toHaveCount(1);
+    await expect(row).toContainText("גם מנהל/ת");
     await expect(row.getByRole("button", { name: "מחיקה" })).toHaveCount(0);
     await page.goto(`/admin/teachers/${teacherId}`);
     await expect(page.getByRole("button", { name: "מחיקת מורה" })).toHaveCount(0);

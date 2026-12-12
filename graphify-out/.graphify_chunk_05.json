@@ -1,0 +1,1231 @@
+{
+ "nodes": [
+  {
+   "id": "spec_wireframes_wireframes",
+   "label": "Musicly wireframes sheet (19 screens, Hebrew RTL)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Grayscale low-fidelity wireframes of a music school management app; all screens share a right-side sidebar layout except login."
+  },
+  {
+   "id": "spec_wireframes_login",
+   "label": "Login screen (התחברות)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Centered card: avatar, 'ברוכים הבאים', email + password fields, login button, forgot-password link; no sidebar."
+  },
+  {
+   "id": "spec_wireframes_dashboard",
+   "label": "Home / Overview dashboard (דף הבית)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "4 stat cards (12 students, 8 teachers, 24 lessons this week, 3 pending requests) plus upcoming-lessons list."
+  },
+  {
+   "id": "spec_wireframes_calendar",
+   "label": "Calendar / Schedule (לוח שנה)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Weekly time grid 14:00-20:00 with day/week/month toggle, today button, date navigation; lesson blocks per slot."
+  },
+  {
+   "id": "spec_wireframes_lesson_details",
+   "label": "Lesson details panel (תצוגת שיעור)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Read-only fields (student, teacher, date, time, room, status 'מתוכנן') with Edit, Cancel lesson, Restore lesson buttons; close X."
+  },
+  {
+   "id": "spec_wireframes_lesson_create",
+   "label": "Create lesson / lesson series (יצירת שיעור)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs single lesson / series; student, teacher, date, start/end time, room, notes; Create and Cancel."
+  },
+  {
+   "id": "spec_wireframes_students_list",
+   "label": "Students list (תלמידים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Search + table (name, phone, email, actions) with '+ תלמיד חדש' button."
+  },
+  {
+   "id": "spec_wireframes_student_details",
+   "label": "Student details panel (תלמיד פרטים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs: general details, notes, lesson history, attendance; phone, email, parent/guardian, lesson type; Edit / Delete."
+  },
+  {
+   "id": "spec_wireframes_teachers_list",
+   "label": "Teachers list (מורים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Search + table (name, specialization/instrument, phone, actions) with '+ מורה חדש'."
+  },
+  {
+   "id": "spec_wireframes_teacher_details",
+   "label": "Teacher details panel (מורה פרטים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs: general, availability, lesson history; phone, email, specialization, rate per lesson (₪120); Edit / Delete."
+  },
+  {
+   "id": "spec_wireframes_teacher_availability",
+   "label": "Teacher availability (זמינות מורה)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Weekly availability per weekday with from/to time dropdowns, 'not available' option, add time slot link, Save."
+  },
+  {
+   "id": "spec_wireframes_approval_requests",
+   "label": "Approval requests list (בקשות אישור)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs: all requests / outside availability / outside operating hours; table date, type, details, status (pending/approved), approve/reject actions."
+  },
+  {
+   "id": "spec_wireframes_student_attendance",
+   "label": "Student attendance (נוכחות תלמיד)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Month navigator (May 2024), table date/time/status (present/absent), 'add attendance record' button."
+  },
+  {
+   "id": "spec_wireframes_notifications",
+   "label": "Notifications (התראות)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs: activity / system messages / archive; items like approval request, lesson cancelled, lesson rescheduled, reminder, with timestamps."
+  },
+  {
+   "id": "spec_wireframes_reports",
+   "label": "Reports (דוחות)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs: student attendance / teacher hours / activity summary; date range + teacher filter, 'הפק דוח' button; table with attendance %."
+  },
+  {
+   "id": "spec_wireframes_ai_assistant",
+   "label": "AI assistant (עוזר AI)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Chat UI: greeting bubble, suggested prompt chips (my lessons this week, students per teacher, cancelled lessons), input 'שאל שאלה'."
+  },
+  {
+   "id": "spec_wireframes_user_management",
+   "label": "User management (ניהול משתמשים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Table users (name, email, status active/blocked, actions edit/delete), '+ משתמש חדש'."
+  },
+  {
+   "id": "spec_wireframes_school_settings",
+   "label": "School settings (הגדרות בית ספר)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs general / operating hours / notification settings; school name, operating hours 08:00-21:00, timezone (GMT+3) Jerusalem; Save."
+  },
+  {
+   "id": "spec_wireframes_rooms_management",
+   "label": "Rooms / locations management (ניהול חדרים)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Table room name, capacity, equipment (piano, drums...), actions edit/delete; '+ חדר חדש'."
+  },
+  {
+   "id": "spec_wireframes_user_profile",
+   "label": "User profile (פרופיל משתמש)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Tabs personal details / notifications / change password; full name, email, role; Save."
+  },
+  {
+   "id": "spec_wireframes_sidebar_nav",
+   "label": "Right-side sidebar navigation (בית, לוח שנה, תלמידים, מורים, שיעורים, התראות, דוחות, הגדרות)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Persistent RTL sidebar on every authenticated screen; active item highlighted."
+  },
+  {
+   "id": "spec_wireframes_top_bar",
+   "label": "Top bar with user name, notification bell and avatar",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_stat_cards",
+   "label": "Dashboard stat cards (students, teachers, weekly lessons, pending requests)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_upcoming_lessons_list",
+   "label": "Upcoming lessons list (time + lesson/teacher)",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_view_toggle",
+   "label": "Day/Week/Month view toggle + date navigation",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_pattern_list_table",
+   "label": "Pattern: searchable list table with primary '+ new' button and edit/delete actions",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_pattern_detail_panel",
+   "label": "Pattern: detail side-panel with close X, tabbed sections, Edit/Delete footer",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_pattern_tabs",
+   "label": "Pattern: segmented tabs for sub-views (requests, notifications, reports, settings, profile)",
+   "file_type": "concept",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "spec_wireframes_rtl_layout",
+   "label": "Hebrew RTL layout decision",
+   "file_type": "rationale",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "All labels right-aligned, sidebar on the right; UI language Hebrew."
+  },
+  {
+   "id": "spec_wireframes_grayscale_lowfi",
+   "label": "Grayscale low-fidelity style",
+   "file_type": "rationale",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Wireframes define structure/content only; visual language comes from the style guide."
+  },
+  {
+   "id": "spec_wireframes_ai_prompt_chips",
+   "label": "Suggested prompt chips in AI assistant",
+   "file_type": "image",
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_login",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_dashboard",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_calendar",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_lesson_details",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_lesson_create",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_students_list",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_student_details",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_teachers_list",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_teacher_details",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_teacher_availability",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_student_attendance",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_notifications",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_reports",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_ai_assistant",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_user_management",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_school_settings",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_rooms_management",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_wireframes",
+   "target": "spec_wireframes_user_profile",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_calendar",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_details",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_create",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_students_list",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_student_details",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teachers_list",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_details",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_availability",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_approval_requests",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_student_attendance",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_notifications",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_reports",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_ai_assistant",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_user_management",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_school_settings",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_rooms_management",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_user_profile",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_top_bar",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_stat_cards",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_upcoming_lessons_list",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_calendar",
+   "target": "spec_wireframes_view_toggle",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_ai_assistant",
+   "target": "spec_wireframes_ai_prompt_chips",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_students_list",
+   "target": "spec_wireframes_pattern_list_table",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teachers_list",
+   "target": "spec_wireframes_pattern_list_table",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_user_management",
+   "target": "spec_wireframes_pattern_list_table",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_rooms_management",
+   "target": "spec_wireframes_pattern_list_table",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_approval_requests",
+   "target": "spec_wireframes_pattern_list_table",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_details",
+   "target": "spec_wireframes_pattern_detail_panel",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_student_details",
+   "target": "spec_wireframes_pattern_detail_panel",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_details",
+   "target": "spec_wireframes_pattern_detail_panel",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_approval_requests",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_notifications",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_reports",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_school_settings",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_user_profile",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_create",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_student_details",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_details",
+   "target": "spec_wireframes_pattern_tabs",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_rtl_layout",
+   "target": "spec_wireframes_wireframes",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_grayscale_lowfi",
+   "target": "spec_wireframes_wireframes",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_rtl_layout",
+   "target": "spec_wireframes_sidebar_nav",
+   "relation": "rationale_for",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_login",
+   "target": "spec_wireframes_dashboard",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_calendar",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_calendar",
+   "target": "spec_wireframes_lesson_details",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_calendar",
+   "target": "spec_wireframes_lesson_create",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_students_list",
+   "target": "spec_wireframes_student_details",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teachers_list",
+   "target": "spec_wireframes_teacher_details",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_details",
+   "target": "spec_wireframes_teacher_availability",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_student_details",
+   "target": "spec_wireframes_student_attendance",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_dashboard",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_stat_cards",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_upcoming_lessons_list",
+   "target": "spec_wireframes_lesson_details",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_details",
+   "target": "spec_wireframes_lesson_create",
+   "relation": "calls",
+   "confidence": "INFERRED",
+   "confidence_score": 0.55,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_teacher_availability",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_school_settings",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_rooms_management",
+   "target": "spec_wireframes_lesson_create",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_reports",
+   "target": "spec_wireframes_student_attendance",
+   "relation": "shares_data_with",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_notifications",
+   "target": "spec_wireframes_approval_requests",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_students_list",
+   "target": "spec_wireframes_teachers_list",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.95,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_user_management",
+   "target": "spec_wireframes_rooms_management",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "spec_wireframes_lesson_details",
+   "target": "spec_wireframes_lesson_create",
+   "relation": "conceptually_related_to",
+   "confidence": "AMBIGUOUS",
+   "confidence_score": 0.3,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "spec_wireframes_lesson_scheduling_flow",
+   "label": "Lesson scheduling flow",
+   "nodes": [
+    "spec_wireframes_calendar",
+    "spec_wireframes_lesson_create",
+    "spec_wireframes_lesson_details",
+    "spec_wireframes_rooms_management",
+    "spec_wireframes_teacher_availability"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png"
+  },
+  {
+   "id": "spec_wireframes_approval_flow",
+   "label": "Out-of-hours/availability approval flow",
+   "nodes": [
+    "spec_wireframes_teacher_availability",
+    "spec_wireframes_school_settings",
+    "spec_wireframes_approval_requests",
+    "spec_wireframes_notifications"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png"
+  },
+  {
+   "id": "spec_wireframes_people_management",
+   "label": "People list-to-detail management",
+   "nodes": [
+    "spec_wireframes_students_list",
+    "spec_wireframes_student_details",
+    "spec_wireframes_teachers_list",
+    "spec_wireframes_teacher_details",
+    "spec_wireframes_student_attendance"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "/Users/evasokolovsky/Claude/musicly/spec/wireframes.png": 1
+ }
+}
