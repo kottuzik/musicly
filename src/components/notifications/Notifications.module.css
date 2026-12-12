@@ -170,7 +170,8 @@ a.title:hover {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 12px;
-  align-items: end;
+  /* Top-aligned: the hint under the amount must not push the unit field down. */
+  align-items: start;
 }
 
 .checkboxLine {

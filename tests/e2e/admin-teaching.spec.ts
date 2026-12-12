@@ -221,7 +221,9 @@ test.describe("an admin who also teaches", () => {
     await expect(page.getByRole("heading", { name: "תזכורות לשיעורים" })).toBeVisible();
     await page.getByRole("checkbox", { name: "לשלוח לי תזכורות לפני שיעורים" }).check();
     await page.getByRole("checkbox", { name: "שעה לפני" }).check();
-    await page.getByRole("button", { name: "שמירה" }).last().click();
+    // Admins also have the summary e-mail forms below, so save the reminders form itself.
+    const reminders = page.locator("form").filter({ has: page.getByRole("checkbox", { name: "לשלוח לי תזכורות לפני שיעורים" }) });
+    await reminders.getByRole("button", { name: "שמירה" }).click();
     await expect(page.getByText("העדפות התזכורות נשמרו.")).toBeVisible();
   });
 

@@ -2,11 +2,18 @@
 
 import { revalidatePath } from "next/cache";
 import type { ActionState } from "@/lib/actions";
-import { requireProfile, requireTeaching } from "@/lib/auth/session";
+import { ADMIN_ROLES } from "@/lib/auth/roles";
+import { requireProfile, requireRole, requireTeaching } from "@/lib/auth/session";
 import { dbErrorMessage } from "@/lib/errors";
 import { createClient } from "@/lib/supabase/server";
 import { fieldErrors } from "@/lib/validation/auth";
-import { channelSchema, lessonReminderSchema, notificationIdsSchema } from "@/lib/validation/notifications";
+import {
+  channelSchema,
+  lessonReminderSchema,
+  notificationIdsSchema,
+  summaryNowSchema,
+  summaryPreferencesSchema,
+} from "@/lib/validation/notifications";
 import { loadLessonReminder, loadReminderSettings } from "./queries";
 import { buildOffsets } from "./reminders";
 
@@ -138,4 +145,49 @@ export async function saveLessonReminder(_prev: ActionState, formData: FormData)
   if (error) return { error: dbErrorMessage(error) };
   revalidatePath("/teacher/calendar");
   return { ok: true, success: "התזכורת לשיעור נשמרה." };
+}
+
+// Summary e-mails (Milestone 14): the automatic summary preference, admins only.
+export async function saveSummaryPreferences(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  await requireRole(ADMIN_ROLES);
+  const parsed = summaryPreferencesSchema.safeParse({
+    enabled: formData.get("enabled") === "on",
+    frequency: String(formData.get("frequency") ?? ""),
+    weekday: String(formData.get("weekday") ?? ""),
+    monthDay: String(formData.get("monthDay") ?? ""),
+    hour: String(formData.get("hour") ?? ""),
+  });
+  if (!parsed.success) return { fieldErrors: fieldErrors(parsed.error) };
+  const p = parsed.data;
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("save_summary_preferences", {
+    p_enabled: p.enabled, p_frequency: p.frequency, p_weekday: p.weekday, p_month_day: p.monthDay, p_hour: p.hour,
+  });
+  if (error) return { error: dbErrorMessage(error) };
+  revalidatePath("/profile");
+  return {
+    ok: true,
+    success: p.enabled ? "ההעדפה נשמרה. הסיכום האוטומטי מופעל." : "ההעדפה נשמרה. הסיכום האוטומטי כבוי.",
+  };
+}
+
+// "Send me a summary now": the database checks the role, the period, the hourly limit and the
+// allowed address, and sends only to the signed-in admin.
+export async function sendSummaryNow(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const profile = await requireRole(ADMIN_ROLES);
+  const parsed = summaryNowSchema.safeParse({
+    period: String(formData.get("period") ?? ""),
+    days: String(formData.get("days") ?? ""),
+  });
+  if (!parsed.success) return { fieldErrors: fieldErrors(parsed.error) };
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("request_summary_now", {
+    p_period_kind: parsed.data.period,
+    p_days: parsed.data.days as unknown as number,
+  });
+  if (error) return { error: dbErrorMessage(error) };
+  const label = (data as { label?: string } | null)?.label ?? "";
+  // Dates and the address are left-to-right: isolate them so the Hebrew sentence keeps their order.
+  const ltr = (text: string) => `\u2066${text}\u2069`;
+  return { ok: true, success: `הסיכום (${ltr(label)}) נשלח לכתובת ${ltr(profile.email)} ויגיע תוך דקה או שתיים.` };
 }

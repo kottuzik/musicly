@@ -16,7 +16,8 @@
     "create-super-admin": "tsx scripts/create-super-admin.ts",
     "seed-test-users": "tsx scripts/seed-test-users.ts",
     "dispatch-emails": "tsx scripts/dispatch-emails.ts",
-    "check-n8n": "tsx scripts/check-n8n.ts"
+    "check-n8n": "tsx scripts/check-n8n.ts",
+    "check-n8n-summary": "tsx scripts/check-n8n-summary.ts"
   },
   "dependencies": {
     "@fullcalendar/react": "^7.1.3",

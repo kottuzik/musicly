@@ -30,3 +30,37 @@
 
 ### עדכון הקובץ במאגר
 אחרי שינוי ב־n8n: **Download** של ה־Workflow, ולפני שמירה כאן לוודא שאין בקובץ טוקן, סוד או מזהה צ'אט אמיתי (`CHAT_ID` נשאר `REPLACE_WITH_GROUP_CHAT_ID`, `APP_URL` נשאר `http://localhost:3000`).
+
+## `admin-summary.json` — סיכום תקופתי למנהלים באימייל (אבן דרך 14)
+
+מסד הנתונים של האפליקציה בודק כל 5 דקות למי מגיע סיכום (שבועי או חודשי, ביום ובשעה שכל מנהל בחר במסך הפרופיל), ושולח לכאן רק כשיש למי לשלוח. גם הכפתור „שליחת סיכום עכשיו” בפרופיל שולח לכאן. ה־Workflow לא קורא שום דבר מהאפליקציה: הוא מקבל את המספרים, בונה אימייל בעברית ושולח אותו דרך Resend.
+
+| שלב | מה הוא עושה |
+|---|---|
+| **Webhook** | מקבל `POST`. בודק את הכותרת `X-Musicly-Secret` (Header Auth). בלי הסוד הנכון — נדחה. עונה רק אחרי שהאימייל נשלח, כך ששגיאה חוזרת לאפליקציה ותנוסה שוב. |
+| **Settings** | `APP_URL` — כתובת האפליקציה לקישור באימייל (ב־Development: `http://localhost:3000`). `FROM` — כתובת השולח, אותה כתובת כמו `EMAIL_FROM` באפליקציה. אלה אינם סודות. |
+| **Build email** | בונה את הנושא, את האימייל (RTL, מתאים לטלפון) ואת גרסת הטקסט. בלי שמות תלמידים ובלי פרטי קשר. |
+| **Send with Resend** | שולח דרך Resend עם `Idempotency-Key`, כך שאותו סיכום לא יישלח פעמיים. מנסה שוב אם נכשל. |
+
+גם כאן לא נשמרים נתונים של הפעלות שהצליחו.
+
+### הגדרה (פעם אחת)
+1. ב־n8n: **Workflows ▸ Import from File** ← לבחור את `admin-summary.json`.
+2. בנוד **Webhook**: Credential for Header Auth ← Create new: Name = `X-Musicly-Secret`, Value = **סוד משותף חדש** (מחרוזת ארוכה ואקראית, שונה מהסוד של הטלגרם).
+3. בנוד **Send with Resend**: Credential for Header Auth ← Create new: Name = `Authorization`, Value = `Bearer ` ואחריו מפתח Resend.
+4. בנוד **Settings**: למלא `FROM` (ולשנות את `APP_URL` אם צריך).
+5. לשמור ולהפעיל (Active / Publish). להעתיק את ה־**Production URL** של ה־Webhook.
+6. ב־Supabase (הפרויקט המתאים) ▸ SQL Editor — לשמור ב־Vault את הכתובת, הסוד, ומי מותר לקבל:
+   ```sql
+   select vault.create_secret('<Production URL של ה־Webhook>', 'n8n_summary_url');
+   select vault.create_secret('<הסוד המשותף>', 'n8n_summary_secret');
+   -- Development: כתובות הבדיקה, מופרדות בפסיקים. Production: '*' (כולם), רק כשמחליטים להפעיל.
+   select vault.create_secret('<כתובות הבדיקה>', 'summary_allowed_recipients');
+   ```
+7. ב־`.env` המקומי: `N8N_SUMMARY_URL=<אותה כתובת>`, ואז `npm run check-n8n-summary` — שתי הקריאות צריכות להידחות.
+
+### בדיקה
+במסך **פרופיל ▸ העדפות ▸ סיכום עכשיו**: לבחור תקופה וללחוץ „שליחת סיכום עכשיו”. האימייל מגיע תוך דקה או שתיים, רק אם הכתובת שלך ב־`summary_allowed_recipients`. שליחות שנכשלו נרשמות ב־`job_runs` (job = `dispatch_scheduled_summaries`).
+
+### עדכון הקובץ במאגר
+אחרי שינוי ב־n8n: **Download** של ה־Workflow, ולפני שמירה כאן לוודא שאין בקובץ מפתח, סוד או כתובת אמיתית (`FROM` נשאר `REPLACE_WITH_EMAIL_FROM`, `APP_URL` נשאר `http://localhost:3000`).

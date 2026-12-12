@@ -1,0 +1,138 @@
+{
+  "name": "Musicly — סיכום תקופתי למנהלים באימייל",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "musicly-summary",
+        "authentication": "headerAuth",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "5c1e0f7a-2d3b-4e8f-9a10-7b2c3d4e5f01",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "musicly-summary"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "app-url",
+              "name": "APP_URL",
+              "value": "http://localhost:3000",
+              "type": "string"
+            },
+            {
+              "id": "from",
+              "name": "FROM",
+              "value": "REPLACE_WITH_EMAIL_FROM",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "5c1e0f7a-2d3b-4e8f-9a10-7b2c3d4e5f02",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Builds the summary e-mail (Hebrew, right to left, fits a phone) from what the app sent.\n// The app sends only numbers, teacher names in the cancellation list and the recipient address.\nconst body = $('Webhook').first().json.body;\nconst settings = $('Settings').first().json;\n\nconst esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;');\nconst num = (v) => Number(v ?? 0);\nconst c = body.counts || {};\nconst period = body.period || {};\nconst label = String(period.label || '');\nconst monthly = body.kind === 'monthly' || period.kind === 'month';\n\nconst subject = (body.kind === 'weekly' ? 'הסיכום השבועי של בית הספר' : body.kind === 'monthly' ? 'הסיכום החודשי של בית הספר' : 'סיכום בית הספר') + ' · ' + label;\nconst when = monthly ? 'בחודש ' + label : body.kind === 'weekly' ? 'בשבוע ' + label : 'בתקופה ' + label;\nconst link = String(settings.APP_URL || '').replace(/\\/$/, '') + (body.app_path || '/admin/requests');\nconst rate = c.cancel_rate === null || c.cancel_rate === undefined ? '—' : num(c.cancel_rate) + '%';\nconst teachers = Array.isArray(c.cancellations_by_teacher) ? c.cancellations_by_teacher : [];\nconst open = c.open_requests || {};\nconst requests = [\n  ['זמינות והיעדרויות', num(open.availability)],\n  ['שינוי וביטול שיעורים', num(open.changes)],\n  ['שיבוץ מחוץ לזמינות', num(open.booking)],\n];\n\nconst tile = (title, value, warn) =>\n  '<td width=\"50%\" style=\"padding:6px;vertical-align:top;\">' +\n  '<div style=\"background:' + (warn ? '#FEF3C7' : '#EDE9FE') + ';border-radius:10px;padding:12px 14px;\">' +\n  '<div style=\"font-size:13px;line-height:18px;color:' + (warn ? '#92400E' : '#4C4A5E') + ';\">' + esc(title) + '</div>' +\n  '<div style=\"font-size:24px;line-height:32px;font-weight:700;color:' + (warn ? '#92400E' : '#1E1B2E') + ';\">' + esc(value) + '</div>' +\n  '</div></td>';\nconst row = (name, value, first) =>\n  '<tr><td style=\"padding:6px 0;' + (first ? '' : 'border-top:1px solid #E6E4EF;') + '\">' + esc(name) + '</td>' +\n  '<td style=\"padding:6px 0;text-align:left;' + (first ? '' : 'border-top:1px solid #E6E4EF;') + '\">' + esc(value) + '</td></tr>';\n\nconst unreported = num(c.unreported);\nconst tiles = [\n  tile('שיעורים שהתקיימו', num(c.held), false),\n  tile('ביטולים', num(c.cancelled) + ' (' + rate + ')', false),\n  ...(unreported > 0 ? [tile('ממתינים לדיווח נוכחות', unreported, true)] : []),\n  tile('שיעורים הדורשים טיפול', num(c.attention), num(c.attention) > 0),\n];\nconst tileRows = [];\nfor (let i = 0; i < tiles.length; i += 2) tileRows.push('<tr>' + tiles[i] + (tiles[i + 1] || '<td width=\"50%\"></td>') + '</tr>');\n\nconst teacherHtml = teachers.length\n  ? '<table role=\"presentation\" width=\"100%\" style=\"border-collapse:collapse;font-size:15px;\">' + teachers.map((t, i) => row(t.name, num(t.count), i === 0)).join('') + '</table>'\n  : '<p style=\"margin:0;font-size:15px;color:#5F5C73;\">לא היו ביטולים בתקופה הזו.</p>';\nconst requestsHtml = '<table role=\"presentation\" width=\"100%\" style=\"border-collapse:collapse;font-size:15px;\">' + requests.map((r, i) => row(r[0], r[1], i === 0)).join('') + '</table>';\n\nconst html = '<!doctype html>\\n<html lang=\"he\" dir=\"rtl\">\\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"></head>\\n' +\n  '<body style=\"margin:0;padding:16px;background:#F8F7FB;font-family:Heebo,Arial,sans-serif;color:#1E1B2E;\">\\n' +\n  '<div dir=\"rtl\" style=\"max-width:600px;margin:0 auto;background:#FFFFFF;border:1px solid #D5D2E2;border-radius:12px;padding:20px;text-align:right;\">\\n' +\n  '<h1 style=\"margin:0 0 4px;font-size:20px;line-height:28px;\">' + esc(subject) + '</h1>\\n' +\n  '<p style=\"margin:0 0 16px;font-size:15px;line-height:22px;color:#5F5C73;\">תמונת מצב של בית הספר ' + esc(when) + '.</p>\\n' +\n  '<table role=\"presentation\" width=\"100%\" style=\"border-collapse:collapse;margin:0 -6px 12px;\">' + tileRows.join('') + '</table>\\n' +\n  '<h2 style=\"margin:16px 0 6px;font-size:16px;line-height:24px;\">ביטולים לפי מורה</h2>\\n' + teacherHtml + '\\n' +\n  '<h2 style=\"margin:16px 0 6px;font-size:16px;line-height:24px;\">בקשות פתוחות</h2>\\n' + requestsHtml + '\\n' +\n  '<p style=\"margin:20px 0 0;\"><a href=\"' + esc(link) + '\" style=\"display:inline-block;padding:10px 18px;border-radius:8px;background:#6B46C1;color:#FFFFFF;text-decoration:none;font-weight:600;\">לפתיחת האפליקציה</a></p>\\n' +\n  '<p style=\"margin:16px 0 0;font-size:13px;line-height:18px;color:#5F5C73;\">ספירת השיעורים זהה למסך הדוחות. שיעורים מבוטלים וימי סגירה אינם נספרים כשיעורים שהתקיימו. אפשר לשנות או לכבות את הסיכום במסך הפרופיל ▸ העדפות.</p>\\n' +\n  '</div>\\n</body>\\n</html>';\n\nconst text = [\n  subject,\n  'תמונת מצב של בית הספר ' + when + '.',\n  '',\n  'שיעורים שהתקיימו: ' + num(c.held),\n  'ביטולים: ' + num(c.cancelled) + ' (' + rate + ')',\n  ...(unreported > 0 ? ['ממתינים לדיווח נוכחות: ' + unreported] : []),\n  'שיעורים הדורשים טיפול: ' + num(c.attention),\n  '',\n  'ביטולים לפי מורה:',\n  ...(teachers.length ? teachers.map((t) => '- ' + t.name + ': ' + num(t.count)) : ['לא היו ביטולים בתקופה הזו.']),\n  '',\n  'בקשות פתוחות:',\n  ...requests.map((r) => '- ' + r[0] + ': ' + r[1]),\n  '',\n  'לפתיחת האפליקציה: ' + link,\n].join('\\n');\n\nreturn [{ json: { from: settings.FROM, to: body.to, subject, html, text, idempotency_key: body.idempotency_key } }];\n"
+      },
+      "id": "5c1e0f7a-2d3b-4e8f-9a10-7b2c3d4e5f03",
+      "name": "Build email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.resend.com/emails",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Idempotency-Key",
+              "value": "={{ $json.idempotency_key }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ from: $json.from, to: [$json.to], subject: $json.subject, html: $json.html, text: $json.text }) }}",
+        "options": {}
+      },
+      "id": "5c1e0f7a-2d3b-4e8f-9a10-7b2c3d4e5f04",
+      "name": "Send with Resend",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Build email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build email": {
+      "main": [
+        [
+          {
+            "node": "Send with Resend",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "all"
+  },
+  "active": false
+}

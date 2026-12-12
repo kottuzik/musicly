@@ -1452,6 +1452,108 @@ export type Database = {
           },
         ]
       }
+      summary_preferences: {
+        Row: {
+          enabled: boolean
+          frequency: string
+          hour: number
+          month_day: number
+          updated_at: string
+          user_id: string
+          weekday: number
+        }
+        ComputedFields: never
+        Insert: {
+          enabled?: boolean
+          frequency?: string
+          hour?: number
+          month_day?: number
+          updated_at?: string
+          user_id: string
+          weekday?: number
+        }
+        Update: {
+          enabled?: boolean
+          frequency?: string
+          hour?: number
+          month_day?: number
+          updated_at?: string
+          user_id?: string
+          weekday?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "summary_preferences_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      summary_sends: {
+        Row: {
+          attempts: number
+          created_at: string
+          due_at: string
+          id: string
+          kind: string
+          last_error: string | null
+          locked_until: string | null
+          next_attempt_at: string
+          period_end: string
+          period_kind: string
+          period_start: string
+          request_id: number | null
+          sent_at: string | null
+          status: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          attempts?: number
+          created_at?: string
+          due_at?: string
+          id?: string
+          kind: string
+          last_error?: string | null
+          locked_until?: string | null
+          next_attempt_at?: string
+          period_end: string
+          period_kind: string
+          period_start: string
+          request_id?: number | null
+          sent_at?: string | null
+          status?: string
+          user_id: string
+        }
+        Update: {
+          attempts?: number
+          created_at?: string
+          due_at?: string
+          id?: string
+          kind?: string
+          last_error?: string | null
+          locked_until?: string | null
+          next_attempt_at?: string
+          period_end?: string
+          period_kind?: string
+          period_start?: string
+          request_id?: number | null
+          sent_at?: string | null
+          status?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "summary_sends_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       teacher_absences: {
         Row: {
           created_at: string
@@ -1768,6 +1870,10 @@ export type Database = {
         }[]
       }
       automation_when: { Args: { p_at: string }; Returns: string }
+      automation_with_reason: {
+        Args: { p_detail: string; p_reason: string }
+        Returns: string
+      }
       availability_impacted_lessons: {
         Args: { p_request_id: string }
         Returns: string[]
@@ -1971,6 +2077,10 @@ export type Database = {
         Args: Record<PropertyKey, never>
         Returns: number
       }
+      dispatch_scheduled_summaries: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       do_cancel_lesson: {
         Args: {
           p_lesson_id: string
@@ -2016,6 +2126,10 @@ export type Database = {
           p_teacher: string
         }
         Returns: undefined
+      }
+      enqueue_due_summaries: {
+        Args: { p_allowed: string; p_now: string }
+        Returns: number
       }
       expire_exception_requests: {
         Args: Record<PropertyKey, never>
@@ -2111,6 +2225,26 @@ export type Database = {
           p_teacher: string
         }
         Returns: string
+      }
+      lesson_counts: {
+        Args: {
+          p_from: string
+          p_group: string
+          p_teacher_id: string
+          p_to: string
+        }
+        Returns: {
+          cancelled: number
+          closed_day: number
+          group_id: string
+          group_name: string
+          held: number
+          scheduled_total: number
+          student_absent: number
+          teacher_absent: number
+          unreported: number
+          upcoming: number
+        }[]
       }
       lesson_notice: {
         Args: {
@@ -2425,6 +2559,10 @@ export type Database = {
         Args: Record<PropertyKey, never>
         Returns: boolean
       }
+      post_summary: {
+        Args: { p_counts: Json; p_id: string; p_secret: string; p_url: string }
+        Returns: undefined
+      }
       preview_lesson_change: {
         Args: {
           p_date: string
@@ -2518,6 +2656,10 @@ export type Database = {
         }
         Returns: string
       }
+      request_summary_now: {
+        Args: { p_days: number; p_period_kind: string }
+        Returns: Json
+      }
       require_admin: {
         Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["user_role"]
@@ -2605,6 +2747,16 @@ export type Database = {
         }
         Returns: string
       }
+      save_summary_preferences: {
+        Args: {
+          p_enabled: boolean
+          p_frequency: string
+          p_hour: number
+          p_month_day: number
+          p_weekday: number
+        }
+        Returns: undefined
+      }
       save_teacher: {
         Args: {
           p_email: string
@@ -2614,6 +2766,13 @@ export type Database = {
           p_phone: string
         }
         Returns: string
+      }
+      scheduled_summary_due_admins: {
+        Args: { p_allowed: string; p_now: string }
+        Returns: {
+          kind: string
+          user_id: string
+        }[]
       }
       school_today: { Args: Record<PropertyKey, never>; Returns: string }
       series_extend_plan: {
@@ -2759,6 +2918,20 @@ export type Database = {
         Returns: {
           start_time: string
         }[]
+      }
+      summary_counts: { Args: { p_from: string; p_to: string }; Returns: Json }
+      summary_housekeeping: { Args: { p_allowed: string }; Returns: Json }
+      summary_period: {
+        Args: { p_days: number; p_kind: string; p_today: string }
+        Returns: {
+          label: string
+          period_end: string
+          period_start: string
+        }[]
+      }
+      summary_recipient_allowed: {
+        Args: { p_allowed: string; p_email: string }
+        Returns: boolean
       }
       teacher_covers: {
         Args: {

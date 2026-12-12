@@ -6,10 +6,10 @@ import stack from "@/components/ui/Stack.module.css";
 import { TeachingCard } from "@/components/teaching/TeachingCard";
 import { ROLE_LABELS, isAdminRole } from "@/lib/auth/roles";
 import { getTeachingId, requireProfile } from "@/lib/auth/session";
-import { loadChannel, loadReminderSettings } from "@/lib/notifications/queries";
+import { loadChannel, loadReminderSettings, loadSummaryPreferences } from "@/lib/notifications/queries";
 import { createClient } from "@/lib/supabase/server";
 import { DetailsForm, PasswordForm } from "./ProfileForms";
-import { ChannelForm, ReminderForm } from "./PreferencesForms";
+import { ChannelForm, ReminderForm, SummaryNowForm, SummaryScheduleForm } from "./PreferencesForms";
 
 export const metadata: Metadata = { title: "פרופיל" };
 
@@ -37,10 +37,15 @@ export default async function ProfilePage({ searchParams }: PageProps<"/profile"
           supabase.from("teachers").select("id, teacher_skills(lesson_type_id)").eq("profile_id", profile.id).maybeSingle(),
         ])
       : [{ data: null }, { data: null }];
-  const [channel, reminders] =
+  const showSummary = isAdmin && profile.status === "active";
+  const [channel, reminders, summaryPrefs] =
     current === "preferences"
-      ? await Promise.all([loadChannel(supabase, profile.id), isTeacher ? loadReminderSettings(supabase) : null])
-      : [null, null];
+      ? await Promise.all([
+          loadChannel(supabase, profile.id),
+          isTeacher ? loadReminderSettings(supabase) : null,
+          showSummary ? loadSummaryPreferences(supabase) : null,
+        ])
+      : [null, null, null];
 
   return (
     <div className={stack.page}>
@@ -57,6 +62,18 @@ export default async function ProfilePage({ searchParams }: PageProps<"/profile"
               <h2 className={`text-h3 ${stack.sectionTitle}`}>תזכורות לשיעורים</h2>
               <ReminderForm enabled={reminders.enabled} offsets={reminders.offsets} />
             </Card>
+          )}
+          {showSummary && summaryPrefs && (
+            <>
+              <Card>
+                <h2 className={`text-h3 ${stack.sectionTitle}`}>סיכום אוטומטי באימייל</h2>
+                <SummaryScheduleForm prefs={summaryPrefs} />
+              </Card>
+              <Card>
+                <h2 className={`text-h3 ${stack.sectionTitle}`}>סיכום עכשיו</h2>
+                <SummaryNowForm email={profile.email} />
+              </Card>
+            </>
           )}
         </>
       ) : (

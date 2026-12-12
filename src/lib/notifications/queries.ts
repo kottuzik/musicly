@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { SUMMARY_DEFAULTS, type SummaryPreferences } from "@/lib/time/summary";
 import type { Database } from "@/types/database";
 import type { NotificationTab } from "./labels";
 
@@ -78,4 +79,17 @@ export async function loadPendingRequests(
   for (const r of approval?.data ?? []) pending[r.id] = { version: r.version, kind: null };
   for (const r of availability?.data ?? []) pending[r.id] = { version: r.version, kind: null };
   return pending;
+}
+
+// The admin's summary e-mail preference (RLS: their own row only). No row = the defaults (off).
+export async function loadSummaryPreferences(supabase: Client): Promise<SummaryPreferences> {
+  const { data } = await supabase.from("summary_preferences").select("enabled, frequency, weekday, month_day, hour").maybeSingle();
+  if (!data) return SUMMARY_DEFAULTS;
+  return {
+    enabled: data.enabled,
+    frequency: data.frequency === "monthly" ? "monthly" : "weekly",
+    weekday: data.weekday,
+    monthDay: data.month_day,
+    hour: data.hour,
+  };
 }
