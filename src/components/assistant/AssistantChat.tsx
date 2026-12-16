@@ -11,7 +11,7 @@ type Slot = { date: string; weekday: string; start: string; end: string; teacher
 type Turn = { role: "user" | "assistant"; content: string; slots?: Slot[] };
 
 const SUGGESTIONS = [
-  "אילו מורים לפסנתר פנויים ביום רביעי?",
+  "אילו מורים לפסנתר פנויים היום?",
   "מצא מועד חלופי לשיעור שבוטל",
   "כמה שיעורים התקיימו החודש?",
   "נסח הודעה לתלמיד על שינוי שעה",
